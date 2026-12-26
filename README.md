@@ -14,7 +14,7 @@ Launcher, traduções, legendas e dublagens em um só aplicativo, diretamente no
 
 **Importante:** O FalaVR nunca envia nem disponibiliza APKs ou OBBs dos jogos. Para baixar traduções, legendas e dublagens, é necessário possuir o jogo original.
 
-[📱 Baixar o APK direto (sem PC)](https://github.com/fabyo/falavr/releases/download/v4.2/FalaVR-4.2.apk) · [⬇️ Baixar FalaVR 4.2 (instalador completo para PC)](https://github.com/fabyo/falavr/releases/download/v4.2/FalaVR-4.2-Instalador-Completo.zip) · [Todas as versões](https://github.com/fabyo/falavr/releases)
+[📱 Baixar o APK direto (sem PC)](https://github.com/fabyo/falavr/releases/download/v5.2.8/FalaVR-5.2.8.apk) · [⬇️ Baixar FalaVR 5.2.8 (instalador completo para PC)](https://github.com/fabyo/falavr/releases/download/v5.2.8/FalaVR-5.2.8-Instalador-Completo.zip) · [Todas as versões](https://github.com/fabyo/falavr/releases)
 
 Para instalar o APK pelo navegador do Quest, permita "Instalar apps desconhecidos" para o navegador quando o Quest pedir.
 
